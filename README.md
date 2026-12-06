@@ -33,7 +33,7 @@ Free study material from Tesla Coaching Classes, for the **Maharashtra State Boa
 - 🎙️ **[VocalScribe](https://github.com/yelelucky/bolo-keyboard)**: voice typing in any Android app, in English, Hindi or Hinglish. Kotlin · Groq Whisper · [Download the APK](https://github.com/yelelucky/bolo-keyboard/releases/latest)
 - ✅ **[HabitOS](https://github.com/yelelucky/habitos)**: offline-first habit tracker and daily to-do, for phone and computer. React · TypeScript · Supabase · Capacitor · [Open the app](https://habitos.yelelucky.workers.dev/)
 - 📅 **[NEET Planner](https://github.com/yelelucky/neet-planner)**: installable study planner that works offline. Plain JavaScript PWA · Supabase sync · [Open the app](https://yelelucky.github.io/neet-planner/)
-- 🌾 **[AgriLedger](https://github.com/yelelucky/agriledger)**: paddy trading and procurement ledger for a local trader. PWA · Google Sheets sync · [Open the app](https://yelelucky.github.io/agriledger/)
+- 🌾 **[AgriLedger](https://github.com/yelelucky/agriledger)**: paddy trading and procurement ledger, built for a paddy trading business. PWA · Google Sheets sync · [Open the app](https://yelelucky.github.io/agriledger/)
 - 🏫 **[Tesla Coaching website](https://github.com/yelelucky/tesla-website)**: fast static website on GitHub Pages · [Visit](https://yelelucky.github.io/tesla-website/)
 
 ⭐ If something here helps you, a star helps other students and developers find it.
