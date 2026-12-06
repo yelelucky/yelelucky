@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Jitendra Yele (Lucky Bhaiya)</title>
+  <desc id="d">Teacher at Tesla Coaching Classes, Kawarabandh. Free Maharashtra SSC Board study material and apps built with AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2A5B"/>
+      <stop offset="1" stop-color="#1E3F86"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="0" y="284" width="1200" height="16" fill="#DDA733"/>
+  <circle cx="150" cy="142" r="92" fill="#FFFFFF" opacity="0.08"/>
+  <path d="M168 52 L104 156 H146 L126 236 L200 120 H156 Z" fill="#DDA733"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="290" y="118" font-size="58" font-weight="700">Jitendra Yele</text>
+    <text x="290" y="168" font-size="30" fill="#DDA733" font-weight="600">Lucky Bhaiya · Tesla Coaching Classes</text>
+    <text x="290" y="222" font-size="26" opacity="0.92">Free SSC Board study material  ·  Apps built with AI</text>
+  </g>
+</svg>
